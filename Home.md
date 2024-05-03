@@ -13,7 +13,7 @@ import { XYZ } from "hypixel-ts-library";
 ```
 3. Profit
 
-Next, read into the types available [here](https://github.com/findlogan/Hypixel-TS-Library)
+Next, read into the types available [here](https://github.com/findlogan/Hypixel-TS-Library/wiki/Types-Available)
 
 ## Future Development Plans
 
