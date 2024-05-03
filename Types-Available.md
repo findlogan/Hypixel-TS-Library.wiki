@@ -4,5 +4,5 @@ This page serves as a master list of all the types you can use. Currently, the l
 
 Links to the appropriate wiki pages are also provided (if a page currently exists).
 
-- Bazaar
+- [Bazaar](https://github.com/findlogan/Hypixel-TS-Library/wiki/Bazaar-Types)
 - Profile
